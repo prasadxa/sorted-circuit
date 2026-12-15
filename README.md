@@ -10,6 +10,23 @@ Built for the **iQOO Builders Cup – India Edition**, **Productivity track**.
 
 **Pitch deck:** https://claude.ai/artifact/RcvPwJ9aHQGjo6jf5kynqy (the link may need sharing before it opens)
 
+## How Sorted meets the Round 1 criteria
+
+**Innovation.** Sorted is an on-device, cross-app agent built around calls, WhatsApp voice notes, Hinglish, UPI and Blinkit, rather than a general-purpose cloud assistant.
+
+**Mobile relevance.** Circuit runs on the iQOO 16's Snapdragon 8 Elite Extreme Gen 6. It uses the phone's voice, notifications, accessibility and IR blaster, and works in airplane mode.
+
+**Feasibility.** It uses small 3-4B, 4-bit open models and standard Android APIs. Round 2 is a narrow hero flow. Cloud is opt-in and only for live calls.
+
+**Real-world impact.** It is made for students, professionals, small shops and families. It is private, with no per-task cloud cost.
+
+## Timeline
+
+- Dec 16: shortlist
+- Dec 16-20: prototype round
+- Dec 22: top 15 teams
+- Dec 26-27: Grand Finale in Bengaluru
+
 ## Problem
 
 Every day, Indians handle missed calls, WhatsApp floods, Hindi and Marathi voice notes, emails, bills and repeat orders spread across many apps. Important tasks get buried, and nothing ties them together.
