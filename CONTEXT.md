@@ -24,7 +24,7 @@ _Last updated: 2026-12-16_
 | Person | Role |
 |---|---|
 | Prasad Dhanade | Team lead (portal: "Team Sorted") — role details: _TBD_ |
-| Nigam Roy | Member — has not joined the portal team yet; role details: _TBD_ |
+| Nigam Roy | Member — has not joined the portal team yet; Prasad builds solo for now |
 
 ## Links
 
@@ -38,7 +38,9 @@ _Last updated: 2026-12-16_
 |---|---|
 | Round 1 idea | ✅ Submitted Dec 15 with deck link + README link |
 | Pitch deck | ✅ 17 slides, Then-vs-Now theme, real iQOO 16 on cover |
-| Research | ✅ 01–04 done · 🔄 05 (feature + build plan) in progress |
+| Research | ✅ 01–05 done (`docs/research/`) |
+| Decisions Q1–Q10 | ✅ Recorded below |
+| Architecture | 🔄 Proposal being drafted (`docs/ARCHITECTURE.md`) |
 | Android app | ⏳ Not started (`android/` is a placeholder) |
 | Round 2 prototype | ⏳ Dec 16–20 |
 
@@ -86,6 +88,16 @@ Also in the prototype: missed-call auto-message with voice-note summary; WhatsAp
 | 2026-12-16 | Orders: **draft offline, order online** — AI runs offline; after the user's tap Circuit opens Blinkit/Instamart with network on. Features are split into offline (most) and online (some) | Blinkit has no public API; nothing can order in airplane mode |
 | 2026-12-16 | App stays **native Android**; team skills are Python/AI, web/backend, UI/design (no prior Kotlin) | iQOO is Android; Kotlin written with AI-assistant help, Python for evals |
 | 2026-12-16 | Research docs and rule files pushed to the public repo | User approved |
+| 2026-12-16 | Build and test on the iQOO Neo 6; iQOO provides an iQOO 15/16 on finale day. Model stays swappable so the finale phone can run a bigger one | Q1 |
+| 2026-12-16 | Offline brain: ready-made small model + prompt tuning (Gemma 4 E2B, fallback ~1.7–2B Qwen), no fine-tuning before Dec 20 | Q2 |
+| 2026-12-16 | Two modes: **offline** (best local models: LLM, STT, TTS) and **online** via the CallMissed API. Online is built fully, not as an afterthought, because some features need it | Q3, Q5 |
+| 2026-12-16 | Online defaults: LLM Claude Haiku 5.5 (Sonnet 5.5 for hard tasks); STT Sarvam saaras:v4; TTS Sarvam bulbul:v4 (all on the CallMissed catalogue) | Q4 |
+| 2026-12-16 | Offline is the default; online is an opt-in toggle with one-time consent, an "Online" badge on every online request, and per-feature choice | Q5 |
+| 2026-12-16 | The CallMissed key lives only on a small **FastAPI relay**; the app never contains it | Q6 |
+| 2026-12-16 | Languages: Hindi + English in the demo; Marathi best effort | Q7 |
+| 2026-12-16 | On stage: stop at the Blinkit/Instamart checkout (no real order) + a real ₹1 UPI payment to a teammate | Q8 |
+| 2026-12-16 | Round 2 extras: prompt-injection security demo; smart home with one IR device (if the Neo 6 has IR) and one Tuya/Smart Life Wi-Fi plug | Q9 |
+| 2026-12-16 | Prasad builds solo for now (Nigam not on the portal team yet); parallel work via AI subagents | Q10 |
 
 ## Open questions
 
@@ -93,7 +105,6 @@ Also in the prototype: missed-call auto-message with voice-note summary; WhatsAp
 - Round 2 submission format and whether a device is provided (check the portal / WhatsApp community).
 - Pitch length for Round 2 and the finale.
 - Final model, runtime and speech stack → decided after `docs/research/05-feature-and-build-plan.md`.
-- Keep the iQOO Neo 6 for the demo, or borrow a newer Snapdragon 8-series phone?
 
 ## Glossary
 
