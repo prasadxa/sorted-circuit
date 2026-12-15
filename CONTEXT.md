@@ -40,7 +40,8 @@ _Last updated: 2026-12-16_
 | Pitch deck | ✅ 17 slides, Then-vs-Now theme, real iQOO 16 on cover |
 | Research | ✅ 01–05 done (`docs/research/`) |
 | Decisions Q1–Q10 | ✅ Recorded below |
-| Architecture | 🔄 Proposal being drafted (`docs/ARCHITECTURE.md`) |
+| Research 06–09 | ✅ Done |
+| Architecture | 🔄 `docs/ARCHITECTURE.md` v2 being finalised with research 06–09 |
 | Android app | ⏳ Not started (`android/` is a placeholder) |
 | Round 2 prototype | ⏳ Dec 16–20 |
 
@@ -91,13 +92,17 @@ Also in the prototype: missed-call auto-message with voice-note summary; WhatsAp
 | 2026-12-16 | Build and test on the iQOO Neo 6; iQOO provides an iQOO 15/16 on finale day. Model stays swappable so the finale phone can run a bigger one | Q1 |
 | 2026-12-16 | Offline brain: ready-made small model + prompt tuning (Gemma 4 E2B, fallback ~1.7–2B Qwen), no fine-tuning before Dec 20 | Q2 |
 | 2026-12-16 | Two modes: **offline** (best local models: LLM, STT, TTS) and **online** via the CallMissed API. Online is built fully, not as an afterthought, because some features need it | Q3, Q5 |
-| 2026-12-16 | Online defaults: LLM Claude Haiku 5.5 (Sonnet 5.5 for hard tasks); STT Sarvam saaras:v4; TTS Sarvam bulbul:v4 (all on the CallMissed catalogue) | Q4 |
+| 2026-12-16 | Online defaults: LLM Claude Haiku 5.5 (Sonnet 5.5 for hard tasks); STT Sarvam saaras:v4; TTS Sarvam bulbul:v4-flash (all on the CallMissed catalogue) | Q4 |
 | 2026-12-16 | Offline is the default; online is an opt-in toggle with one-time consent, an "Online" badge on every online request, and per-feature choice | Q5 |
 | 2026-12-16 | The CallMissed key lives only on a small **FastAPI relay**; the app never contains it | Q6 |
 | 2026-12-16 | Languages: Hindi + English in the demo; Marathi best effort | Q7 |
 | 2026-12-16 | On stage: stop at the Blinkit/Instamart checkout (no real order) + a real ₹1 UPI payment to a teammate | Q8 |
 | 2026-12-16 | Round 2 extras: prompt-injection security demo; smart home with one IR device (if the Neo 6 has IR) and one Tuya/Smart Life Wi-Fi plug | Q9 |
 | 2026-12-16 | Prasad builds solo for now (Nigam not on the portal team yet); parallel work via AI subagents | Q10 |
+| 2026-12-16 | **Launch as a real product** (Play Store): production-level multi-module Kotlin + Compose monorepo, FastAPI relay, evals; Play-compliant `prod` flavour + sideload `demo` flavour | User goal |
+| 2026-12-16 | Circuit must **operate apps in real time like Dots/Duet/Spark/Grok agents**: the LLM plans and acts on unseen apps, no saved commands or key-value macros; live voice (STT/TTS); proper memory and context management. Research 06–09 before designing | User requirement |
+| 2026-12-16 | Use industry-standard naming for files, modules and packages | User requirement |
+| 2026-12-16 | Launch path: **two builds + pitch iQOO** — Play `prod` build is API/link-first (intents, Assistant role, own AppFunctions, every step approved); sideload `demo` build has the full screen-operating agent (Claude plans each step online; app notes/skills as hints, no saved macros); pitch vivo/iQOO for preload at the finale | Research 06; user choice |
 
 ## Open questions
 
