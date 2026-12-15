@@ -41,7 +41,7 @@ _Last updated: 2026-12-16_
 | Research | ✅ 01–05 done (`docs/research/`) |
 | Decisions Q1–Q10 | ✅ Recorded below |
 | Research 06–09 | ✅ Done |
-| Architecture | 🔄 `docs/ARCHITECTURE.md` v2 being finalised with research 06–09 |
+| Architecture | ⏳ `docs/ARCHITECTURE.md` Proposal v2 — awaiting approval (launch path decided: two builds + pitch iQOO) |
 | Android app | ⏳ Not started (`android/` is a placeholder) |
 | Round 2 prototype | ⏳ Dec 16–20 |
 
